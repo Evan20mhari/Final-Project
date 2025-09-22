@@ -104,50 +104,50 @@ namespace SMSystem.Gui.UserGui
             "مستخدم"});
             this.comboBoxRole.Location = new System.Drawing.Point(25, 466);
             this.comboBoxRole.Name = "comboBoxRole";
-            this.comboBoxRole.Size = new System.Drawing.Size(522, 45);
+            this.comboBoxRole.Size = new System.Drawing.Size(522, 28);
             this.comboBoxRole.TabIndex = 7;
             // 
             // label7
             // 
             this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Cairo", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
             this.label7.ForeColor = System.Drawing.Color.Red;
             this.label7.Location = new System.Drawing.Point(427, 416);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(25, 37);
+            this.label7.Size = new System.Drawing.Size(15, 20);
             this.label7.TabIndex = 6;
             this.label7.Text = "*";
             // 
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Cairo", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
             this.label5.ForeColor = System.Drawing.Color.Red;
             this.label5.Location = new System.Drawing.Point(413, 290);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(25, 37);
+            this.label5.Size = new System.Drawing.Size(15, 20);
             this.label5.TabIndex = 6;
             this.label5.Text = "*";
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Cairo", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
             this.label2.ForeColor = System.Drawing.Color.Red;
             this.label2.Location = new System.Drawing.Point(395, 152);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(25, 37);
+            this.label2.Size = new System.Drawing.Size(15, 20);
             this.label2.TabIndex = 6;
             this.label2.Text = "*";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Cairo", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
             this.label3.ForeColor = System.Drawing.Color.Red;
             this.label3.Location = new System.Drawing.Point(461, 64);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(25, 37);
+            this.label3.Size = new System.Drawing.Size(15, 20);
             this.label3.TabIndex = 6;
             this.label3.Text = "*";
             // 
@@ -156,7 +156,7 @@ namespace SMSystem.Gui.UserGui
             this.label8.AutoSize = true;
             this.label8.Location = new System.Drawing.Point(458, 426);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(88, 37);
+            this.label8.Size = new System.Drawing.Size(59, 20);
             this.label8.TabIndex = 2;
             this.label8.Text = "الصلاحية";
             // 
@@ -164,7 +164,8 @@ namespace SMSystem.Gui.UserGui
             // 
             this.textBoxPassword.Location = new System.Drawing.Point(24, 357);
             this.textBoxPassword.Name = "textBoxPassword";
-            this.textBoxPassword.Size = new System.Drawing.Size(522, 45);
+            this.textBoxPassword.PasswordChar = '*';
+            this.textBoxPassword.Size = new System.Drawing.Size(522, 26);
             this.textBoxPassword.TabIndex = 4;
             // 
             // label6
@@ -172,7 +173,7 @@ namespace SMSystem.Gui.UserGui
             this.label6.AutoSize = true;
             this.label6.Location = new System.Drawing.Point(444, 300);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(102, 37);
+            this.label6.Size = new System.Drawing.Size(58, 20);
             this.label6.TabIndex = 2;
             this.label6.Text = "كلمة السر";
             // 
@@ -180,7 +181,7 @@ namespace SMSystem.Gui.UserGui
             // 
             this.textBoxUserName.Location = new System.Drawing.Point(24, 231);
             this.textBoxUserName.Name = "textBoxUserName";
-            this.textBoxUserName.Size = new System.Drawing.Size(522, 45);
+            this.textBoxUserName.Size = new System.Drawing.Size(522, 26);
             this.textBoxUserName.TabIndex = 4;
             // 
             // label4
@@ -188,7 +189,7 @@ namespace SMSystem.Gui.UserGui
             this.label4.AutoSize = true;
             this.label4.Location = new System.Drawing.Point(405, 182);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(140, 37);
+            this.label4.Size = new System.Drawing.Size(74, 20);
             this.label4.TabIndex = 2;
             this.label4.Text = "اسم المستخدم";
             // 
@@ -196,7 +197,7 @@ namespace SMSystem.Gui.UserGui
             // 
             this.textBoxName.Location = new System.Drawing.Point(24, 104);
             this.textBoxName.Name = "textBoxName";
-            this.textBoxName.Size = new System.Drawing.Size(523, 45);
+            this.textBoxName.Size = new System.Drawing.Size(523, 26);
             this.textBoxName.TabIndex = 4;
             // 
             // label1
@@ -204,18 +205,18 @@ namespace SMSystem.Gui.UserGui
             this.label1.AutoSize = true;
             this.label1.Location = new System.Drawing.Point(480, 64);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(67, 37);
+            this.label1.Size = new System.Drawing.Size(40, 20);
             this.label1.TabIndex = 2;
             this.label1.Text = "الاسم:";
             // 
             // UserAddForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(11F, 37F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(605, 650);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.flowLayoutPanelNavBar);
-            this.Font = new System.Drawing.Font("Cairo", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            this.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.MaximizeBox = false;

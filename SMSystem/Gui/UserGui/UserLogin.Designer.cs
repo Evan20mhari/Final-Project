@@ -57,10 +57,11 @@ namespace SMSystem.Gui.UserGui
             // 
             // textBoxPassword
             // 
-            this.textBoxPassword.Font = new System.Drawing.Font("Cairo", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            this.textBoxPassword.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
             this.textBoxPassword.Location = new System.Drawing.Point(69, 572);
             this.textBoxPassword.Name = "textBoxPassword";
-            this.textBoxPassword.Size = new System.Drawing.Size(471, 51);
+            this.textBoxPassword.PasswordChar = '*';
+            this.textBoxPassword.Size = new System.Drawing.Size(471, 29);
             this.textBoxPassword.TabIndex = 4;
             // 
             // label6
@@ -69,16 +70,16 @@ namespace SMSystem.Gui.UserGui
             this.label6.ForeColor = System.Drawing.Color.Gray;
             this.label6.Location = new System.Drawing.Point(69, 532);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(102, 37);
+            this.label6.Size = new System.Drawing.Size(58, 20);
             this.label6.TabIndex = 2;
             this.label6.Text = "كلمة السر";
             // 
             // textBoxUserName
             // 
-            this.textBoxUserName.Font = new System.Drawing.Font("Cairo", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            this.textBoxUserName.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
             this.textBoxUserName.Location = new System.Drawing.Point(69, 474);
             this.textBoxUserName.Name = "textBoxUserName";
-            this.textBoxUserName.Size = new System.Drawing.Size(471, 51);
+            this.textBoxUserName.Size = new System.Drawing.Size(471, 29);
             this.textBoxUserName.TabIndex = 4;
             // 
             // label4
@@ -87,7 +88,7 @@ namespace SMSystem.Gui.UserGui
             this.label4.ForeColor = System.Drawing.Color.Gray;
             this.label4.Location = new System.Drawing.Point(69, 434);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(140, 37);
+            this.label4.Size = new System.Drawing.Size(74, 20);
             this.label4.TabIndex = 2;
             this.label4.Text = "اسم المستخدم";
             // 
@@ -104,7 +105,7 @@ namespace SMSystem.Gui.UserGui
             // 
             // UserLogin
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(11F, 37F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.Control;
             this.ClientSize = new System.Drawing.Size(585, 720);
@@ -114,7 +115,7 @@ namespace SMSystem.Gui.UserGui
             this.Controls.Add(this.label6);
             this.Controls.Add(this.textBoxUserName);
             this.Controls.Add(this.label4);
-            this.Font = new System.Drawing.Font("Cairo", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            this.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
             this.ForeColor = System.Drawing.SystemColors.ButtonFace;
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);

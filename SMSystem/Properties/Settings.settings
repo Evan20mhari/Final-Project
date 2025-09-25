@@ -45,13 +45,13 @@
       <Value Profile="(Default)">الوظيفة</Value>
     </Setting>
     <Setting Name="HigherEmpDate" Type="System.String" Scope="User">
-      <Value Profile="(Default)">2022 /     /</Value>
+      <Value Profile="(Default)">2025 /     /</Value>
     </Setting>
     <Setting Name="LowerEmpDate" Type="System.String" Scope="User">
-      <Value Profile="(Default)">2022 /     /</Value>
+      <Value Profile="(Default)">2025 /     /</Value>
     </Setting>
     <Setting Name="TextBoxReciveDate" Type="System.String" Scope="User">
-      <Value Profile="(Default)"> /     / 2022</Value>
+      <Value Profile="(Default)"> /     / 2025</Value>
     </Setting>
   </Settings>
 </SettingsFile>

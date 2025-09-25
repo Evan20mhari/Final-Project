@@ -229,6 +229,7 @@ namespace SMSystem.Gui.UserGui
             this.Text = "اضافة مستخدم";
             this.TopMost = true;
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.UserAddForm_FormClosing);
+            this.Load += new System.EventHandler(this.UserAddForm_Load);
             this.flowLayoutPanelNavBar.ResumeLayout(false);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();

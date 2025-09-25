@@ -37,6 +37,7 @@ namespace SMSystem
             this.buttonIncome = new System.Windows.Forms.Button();
             this.buttonOutCome = new System.Windows.Forms.Button();
             this.buttonDamage = new System.Windows.Forms.Button();
+            this.buttonOutOfConscneine = new System.Windows.Forms.Button();
             this.buttonSuppliers = new System.Windows.Forms.Button();
             this.buttonCustomers = new System.Windows.Forms.Button();
             this.buttonAnalysis = new System.Windows.Forms.Button();
@@ -44,7 +45,6 @@ namespace SMSystem
             this.buttonHelp = new System.Windows.Forms.Button();
             this.buttonAbout = new System.Windows.Forms.Button();
             this.panelContainer = new System.Windows.Forms.Panel();
-            this.buttonOutOfConscneine = new System.Windows.Forms.Button();
             this.flowLayoutPanelNavBar.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -76,7 +76,7 @@ namespace SMSystem
             // 
             this.buttonhome.Image = global::SMSystem.Properties.Resources.home_32px;
             this.buttonhome.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.buttonhome.Location = new System.Drawing.Point(897, 6);
+            this.buttonhome.Location = new System.Drawing.Point(901, 6);
             this.buttonhome.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.buttonhome.Name = "buttonhome";
             this.buttonhome.Size = new System.Drawing.Size(140, 60);
@@ -89,7 +89,7 @@ namespace SMSystem
             // 
             this.buttonStore.Image = global::SMSystem.Properties.Resources.department_store_32px;
             this.buttonStore.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.buttonStore.Location = new System.Drawing.Point(749, 6);
+            this.buttonStore.Location = new System.Drawing.Point(753, 6);
             this.buttonStore.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.buttonStore.Name = "buttonStore";
             this.buttonStore.Size = new System.Drawing.Size(140, 60);
@@ -102,7 +102,7 @@ namespace SMSystem
             // 
             this.buttonMaterails.Image = global::SMSystem.Properties.Resources.open_box_32px;
             this.buttonMaterails.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.buttonMaterails.Location = new System.Drawing.Point(601, 6);
+            this.buttonMaterails.Location = new System.Drawing.Point(605, 6);
             this.buttonMaterails.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.buttonMaterails.Name = "buttonMaterails";
             this.buttonMaterails.Size = new System.Drawing.Size(140, 60);
@@ -115,7 +115,7 @@ namespace SMSystem
             // 
             this.buttonIncome.Image = global::SMSystem.Properties.Resources.icons8_internal_32px_1;
             this.buttonIncome.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.buttonIncome.Location = new System.Drawing.Point(453, 6);
+            this.buttonIncome.Location = new System.Drawing.Point(457, 6);
             this.buttonIncome.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.buttonIncome.Name = "buttonIncome";
             this.buttonIncome.Size = new System.Drawing.Size(140, 60);
@@ -128,7 +128,7 @@ namespace SMSystem
             // 
             this.buttonOutCome.Image = global::SMSystem.Properties.Resources.icons8_external_32px;
             this.buttonOutCome.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.buttonOutCome.Location = new System.Drawing.Point(305, 6);
+            this.buttonOutCome.Location = new System.Drawing.Point(309, 6);
             this.buttonOutCome.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.buttonOutCome.Name = "buttonOutCome";
             this.buttonOutCome.Size = new System.Drawing.Size(140, 60);
@@ -141,7 +141,7 @@ namespace SMSystem
             // 
             this.buttonDamage.Image = global::SMSystem.Properties.Resources.icons8_damaged_parcel_32px_1;
             this.buttonDamage.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.buttonDamage.Location = new System.Drawing.Point(157, 6);
+            this.buttonDamage.Location = new System.Drawing.Point(161, 6);
             this.buttonDamage.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.buttonDamage.Name = "buttonDamage";
             this.buttonDamage.Size = new System.Drawing.Size(140, 60);
@@ -150,11 +150,24 @@ namespace SMSystem
             this.buttonDamage.UseVisualStyleBackColor = true;
             this.buttonDamage.Click += new System.EventHandler(this.buttonDamage_Click);
             // 
+            // buttonOutOfConscneine
+            // 
+            this.buttonOutOfConscneine.Image = global::SMSystem.Properties.Resources.icons8_export_32px;
+            this.buttonOutOfConscneine.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.buttonOutOfConscneine.Location = new System.Drawing.Point(13, 6);
+            this.buttonOutOfConscneine.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
+            this.buttonOutOfConscneine.Name = "buttonOutOfConscneine";
+            this.buttonOutOfConscneine.Size = new System.Drawing.Size(140, 60);
+            this.buttonOutOfConscneine.TabIndex = 13;
+            this.buttonOutOfConscneine.Text = "   خارج الذمة";
+            this.buttonOutOfConscneine.UseVisualStyleBackColor = true;
+            this.buttonOutOfConscneine.Click += new System.EventHandler(this.buttonOutOfConscneine_Click);
+            // 
             // buttonSuppliers
             // 
             this.buttonSuppliers.Image = global::SMSystem.Properties.Resources.supplier_32px;
             this.buttonSuppliers.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.buttonSuppliers.Location = new System.Drawing.Point(897, 78);
+            this.buttonSuppliers.Location = new System.Drawing.Point(901, 78);
             this.buttonSuppliers.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.buttonSuppliers.Name = "buttonSuppliers";
             this.buttonSuppliers.Size = new System.Drawing.Size(140, 60);
@@ -167,7 +180,7 @@ namespace SMSystem
             // 
             this.buttonCustomers.Image = global::SMSystem.Properties.Resources.users_32px;
             this.buttonCustomers.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.buttonCustomers.Location = new System.Drawing.Point(749, 78);
+            this.buttonCustomers.Location = new System.Drawing.Point(753, 78);
             this.buttonCustomers.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.buttonCustomers.Name = "buttonCustomers";
             this.buttonCustomers.Size = new System.Drawing.Size(140, 60);
@@ -180,7 +193,7 @@ namespace SMSystem
             // 
             this.buttonAnalysis.Image = global::SMSystem.Properties.Resources.chart_32px;
             this.buttonAnalysis.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.buttonAnalysis.Location = new System.Drawing.Point(601, 78);
+            this.buttonAnalysis.Location = new System.Drawing.Point(605, 78);
             this.buttonAnalysis.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.buttonAnalysis.Name = "buttonAnalysis";
             this.buttonAnalysis.Size = new System.Drawing.Size(140, 60);
@@ -191,10 +204,10 @@ namespace SMSystem
             // 
             // buttonUsers
             // 
-            this.buttonUsers.Font = new System.Drawing.Font("Cairo", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            this.buttonUsers.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
             this.buttonUsers.Image = global::SMSystem.Properties.Resources.icons8_select_users_32px;
             this.buttonUsers.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.buttonUsers.Location = new System.Drawing.Point(453, 78);
+            this.buttonUsers.Location = new System.Drawing.Point(457, 78);
             this.buttonUsers.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.buttonUsers.Name = "buttonUsers";
             this.buttonUsers.Size = new System.Drawing.Size(140, 60);
@@ -208,7 +221,7 @@ namespace SMSystem
             // 
             this.buttonHelp.Image = global::SMSystem.Properties.Resources.settings_32px;
             this.buttonHelp.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.buttonHelp.Location = new System.Drawing.Point(305, 78);
+            this.buttonHelp.Location = new System.Drawing.Point(309, 78);
             this.buttonHelp.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.buttonHelp.Name = "buttonHelp";
             this.buttonHelp.Size = new System.Drawing.Size(140, 60);
@@ -221,13 +234,14 @@ namespace SMSystem
             // 
             this.buttonAbout.Image = global::SMSystem.Properties.Resources.about_32px;
             this.buttonAbout.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.buttonAbout.Location = new System.Drawing.Point(157, 78);
+            this.buttonAbout.Location = new System.Drawing.Point(161, 78);
             this.buttonAbout.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
             this.buttonAbout.Name = "buttonAbout";
             this.buttonAbout.Size = new System.Drawing.Size(140, 60);
             this.buttonAbout.TabIndex = 6;
             this.buttonAbout.Text = "حول";
             this.buttonAbout.UseVisualStyleBackColor = true;
+            this.buttonAbout.Visible = false;
             this.buttonAbout.Click += new System.EventHandler(this.buttonAbout_Click);
             // 
             // panelContainer
@@ -239,28 +253,15 @@ namespace SMSystem
             this.panelContainer.Size = new System.Drawing.Size(1062, 598);
             this.panelContainer.TabIndex = 1;
             // 
-            // buttonOutOfConscneine
-            // 
-            this.buttonOutOfConscneine.Image = global::SMSystem.Properties.Resources.icons8_export_32px;
-            this.buttonOutOfConscneine.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.buttonOutOfConscneine.Location = new System.Drawing.Point(9, 6);
-            this.buttonOutOfConscneine.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);
-            this.buttonOutOfConscneine.Name = "buttonOutOfConscneine";
-            this.buttonOutOfConscneine.Size = new System.Drawing.Size(140, 60);
-            this.buttonOutOfConscneine.TabIndex = 13;
-            this.buttonOutOfConscneine.Text = "   خارج الذمة";
-            this.buttonOutOfConscneine.UseVisualStyleBackColor = true;
-            this.buttonOutOfConscneine.Click += new System.EventHandler(this.buttonOutOfConscneine_Click);
-            // 
             // Main
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(11F, 37F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(1062, 673);
             this.Controls.Add(this.panelContainer);
             this.Controls.Add(this.flowLayoutPanelNavBar);
-            this.Font = new System.Drawing.Font("Cairo", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            this.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.IsMdiContainer = true;
             this.Margin = new System.Windows.Forms.Padding(4, 6, 4, 6);

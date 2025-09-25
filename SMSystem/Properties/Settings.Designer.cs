@@ -193,7 +193,7 @@ namespace SMSystem.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("2022 /     /")]
+        [global::System.Configuration.DefaultSettingValueAttribute("2025 /     /")]
         public string HigherEmpDate {
             get {
                 return ((string)(this["HigherEmpDate"]));
@@ -205,7 +205,7 @@ namespace SMSystem.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("2022 /     /")]
+        [global::System.Configuration.DefaultSettingValueAttribute("2025 /     /")]
         public string LowerEmpDate {
             get {
                 return ((string)(this["LowerEmpDate"]));
@@ -217,7 +217,7 @@ namespace SMSystem.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute(" /     / 2022")]
+        [global::System.Configuration.DefaultSettingValueAttribute(" /     / 2025")]
         public string TextBoxReciveDate {
             get {
                 return ((string)(this["TextBoxReciveDate"]));

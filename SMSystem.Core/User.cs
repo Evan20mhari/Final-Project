@@ -1,21 +1,24 @@
-﻿using System;
-using System.Collections.Generic;
+﻿// Updated User.cs in SMSystem.Core
 using System.ComponentModel.DataAnnotations;
-using System.Text;
 
 namespace SMSystem.Core
 {
     public class User
     {
-        [Required]
         public int Id { get; set; }
-        [Required]
+
+        [Required(ErrorMessage = "الاسم الكامل مطلوب")]
+        [StringLength(100, ErrorMessage = "الاسم الكامل لا يمكن أن يتجاوز 100 حرف")]
         public string FullName { get; set; }
-        [Required]
+
+        [Required(ErrorMessage = "اسم المستخدم مطلوب")]
+        [StringLength(50, MinimumLength = 3, ErrorMessage = "اسم المستخدم يجب أن يكون بين 3 و 50 حرف")]
         public string UserName { get; set; }
-        [Required]
+
+        [Required(ErrorMessage = "كلمة السر مطلوبة")]
         public string Password { get; set; }
-        [Required]
+
+        [Required(ErrorMessage = "الصـلاحية مطلوبة")]
         public string Role { get; set; }
     }
 }

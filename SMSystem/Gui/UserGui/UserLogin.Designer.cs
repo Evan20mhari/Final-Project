@@ -36,6 +36,7 @@ namespace SMSystem.Gui.UserGui
             this.textBoxUserName = new System.Windows.Forms.TextBox();
             this.label4 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.linkLabelCreateAccount = new System.Windows.Forms.LinkLabel();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -58,7 +59,7 @@ namespace SMSystem.Gui.UserGui
             // textBoxPassword
             // 
             this.textBoxPassword.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.textBoxPassword.Location = new System.Drawing.Point(69, 572);
+            this.textBoxPassword.Location = new System.Drawing.Point(69, 557);
             this.textBoxPassword.Name = "textBoxPassword";
             this.textBoxPassword.PasswordChar = '*';
             this.textBoxPassword.Size = new System.Drawing.Size(471, 29);
@@ -68,7 +69,7 @@ namespace SMSystem.Gui.UserGui
             // 
             this.label6.AutoSize = true;
             this.label6.ForeColor = System.Drawing.Color.Gray;
-            this.label6.Location = new System.Drawing.Point(69, 532);
+            this.label6.Location = new System.Drawing.Point(69, 517);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(58, 20);
             this.label6.TabIndex = 2;
@@ -77,7 +78,7 @@ namespace SMSystem.Gui.UserGui
             // textBoxUserName
             // 
             this.textBoxUserName.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.textBoxUserName.Location = new System.Drawing.Point(69, 474);
+            this.textBoxUserName.Location = new System.Drawing.Point(69, 463);
             this.textBoxUserName.Name = "textBoxUserName";
             this.textBoxUserName.Size = new System.Drawing.Size(471, 29);
             this.textBoxUserName.TabIndex = 4;
@@ -86,7 +87,7 @@ namespace SMSystem.Gui.UserGui
             // 
             this.label4.AutoSize = true;
             this.label4.ForeColor = System.Drawing.Color.Gray;
-            this.label4.Location = new System.Drawing.Point(69, 434);
+            this.label4.Location = new System.Drawing.Point(69, 423);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(74, 20);
             this.label4.TabIndex = 2;
@@ -98,10 +99,21 @@ namespace SMSystem.Gui.UserGui
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
             this.pictureBox1.Location = new System.Drawing.Point(0, 0);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(585, 412);
+            this.pictureBox1.Size = new System.Drawing.Size(585, 396);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox1.TabIndex = 4;
             this.pictureBox1.TabStop = false;
+            // 
+            // linkLabelCreateAccount
+            // 
+            this.linkLabelCreateAccount.AutoSize = true;
+            this.linkLabelCreateAccount.Location = new System.Drawing.Point(259, 611);
+            this.linkLabelCreateAccount.Name = "linkLabelCreateAccount";
+            this.linkLabelCreateAccount.Size = new System.Drawing.Size(99, 20);
+            this.linkLabelCreateAccount.TabIndex = 5;
+            this.linkLabelCreateAccount.TabStop = true;
+            this.linkLabelCreateAccount.Text = "إنشاء حساب جديد";
+            this.linkLabelCreateAccount.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.linkLabelCreateAccount_LinkClicked);
             // 
             // UserLogin
             // 
@@ -109,6 +121,7 @@ namespace SMSystem.Gui.UserGui
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.Control;
             this.ClientSize = new System.Drawing.Size(585, 720);
+            this.Controls.Add(this.linkLabelCreateAccount);
             this.Controls.Add(this.buttonSave);
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.textBoxPassword);
@@ -129,6 +142,7 @@ namespace SMSystem.Gui.UserGui
             this.Text = "تسجيل الدخول";
             this.TopMost = true;
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.UserAddForm_FormClosing);
+            this.Load += new System.EventHandler(this.UserLogin_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -142,5 +156,6 @@ namespace SMSystem.Gui.UserGui
         private System.Windows.Forms.TextBox textBoxUserName;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.LinkLabel linkLabelCreateAccount;
     }
 }
